@@ -3,7 +3,7 @@
 <div align="center">
   <img src="angkor_wat.jpg" alt="Ангкор-Ват" width="800">
   <br>
-  <i>Ангкор-Ват на закате.</i>
+  <i>Ангкор-Ват на закате</i>
 </div>
 
 
@@ -21,17 +21,10 @@
 
 <br>
 
-<table style="width: 100%; border-collapse: collapse;">
-  <tr>
-    <td style="width: 50%; text-align: center; vertical-align: top; padding: 10px;">
-      <img src="angkor_wat_map_1.jpg" alt="Главный каменный храм" style="width: 100%; max-width: 400px; display: block; margin: 0 auto;">
-      <br>
-      <i style="display: block; margin-top: 8px;">Главный каменный храм</i>
-    </td>
-    <td style="width: 50%; text-align: center; vertical-align: top; padding: 10px;">
-      <img src="angkor_wat_map_2.jpg" alt="Площадь деревянного города" style="width: 100%; max-width: 400px; display: block; margin: 0 auto;">
-      <br>
-      <i style="display: block; margin-top: 8px;">Примерная площадь деревянного города</i>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <img src="angkor_wat_map_1.jpg" alt="Главный каменный храм" width="48%">
+  &nbsp;&nbsp;
+  <img src="angkor_wat_map_2.jpg" alt="Примерная площадь деревянного города" width="48%">
+  <br>
+  <i>Слева — главный каменный храм; справа — примерная площадь деревянного города</i>
+</div>
